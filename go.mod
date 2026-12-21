@@ -1,6 +1,6 @@
 module github.com/gopasspw/gopass
 
-go 1.25.0
+go 1.26
 
 require (
 	filippo.io/age v1.3.2
@@ -35,7 +35,7 @@ require (
 	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e
 	github.com/stretchr/testify v1.12.1
 	github.com/twpayne/go-pinentry/v4 v4.0.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 	github.com/xhit/go-str2duration/v2 v2.2.0
 	github.com/zalando/go-keyring v0.2.9
 	github.com/zeebo/blake3 v0.3.0
